@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: postgres
+  dbname: companydb
+  sslmode: disable
+
+kafka:
+  brokers:
+    - localhost:9092
+  topic: company-events
+  enabled: true
+
+jwt:
+  secret: change-me-in-production
